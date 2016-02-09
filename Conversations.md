@@ -17,6 +17,6 @@ Answer:
 In my experience, Durafets just... don't drift. When they fail, they just die and it's obvious. So checking their drift daily, or even every couple of days is completely unnecessary. If you want, you can check it weekly, just to be sure. I would strongly recommend not using NBS buffers, once durafets are making measurements in SW. The two solutions have very different ionic strengths, so it could take hours to restabilize in the new solution. So you would probably think it drifted and "recalibrate" the sensor, when in fact it didn't. The best way would be to, again, just measure the pH of the header tank via spec, and just don't touch the durafet."
 1w
 
-
+---
 
 Another follow up with Yui... Tris is fine if we don't have a spec on site.
