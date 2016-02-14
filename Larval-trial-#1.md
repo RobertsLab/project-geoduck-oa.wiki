@@ -6,8 +6,19 @@ On the week of February 15th, we will attempt a system trial designed to test a 
 ### Monday 
 Make **Tris Buffer** and calibrate Durafets.
 
+Recipe is as follows: 
 
+Component   |	Target weight (g)
+-----------|---------------
+NaCl |	20.573
+KCl |	0.789
+MgSO4-(H2O)7 |	7.214
+CaCl2 dihydrate	| 1.580
+HCl |	3.34
+TRIS |	9.684
 
+This is based on modifying Salinity to what Laura indicated Friday on the spreadsheet Rhonda provided: 
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Tris_buffer_recipe_1C71167D.png" alt="Tris_buffer_recipe_1C71167D.png"/>
 
 
 
