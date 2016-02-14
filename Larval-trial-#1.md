@@ -24,6 +24,18 @@ This is based on modifying Salinity to what Laura indicated Friday on the spread
 
 Durafets that (currently in system at ~14C) will be placed in beaker with Tris buffer, let sit for about 1 hour then single point calibrated to the value of:  XXXXXXX
 
+The temperature sensor in the Durafet probe is located in the center about 2 inches up from the tip of the probe. Therefore when calibrating or analyzing water pH you must have the bottom two inches of the probe submerged to detect the correct temperature.
+
+Rinse probe with TRIS buffer and place in TRIS buffer. Wait until the pH stabilizes before pressing enter to change the pH.
+
+ Use the “pH Calculator (TRIS/AMP)” [worksheet](https://github.com/RobertsLab/project-geoduck-oa/blob/master/protocols/pH_Calculator%20(TRIS%20AMP).xlsx) to determine what your pH should be at the temperature your TRIS buffer is at. 
+
+_screenshot from worksheet_
+
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/pH_Calculator__TRIS_AMP__1C712748.png" alt="pH_Calculator__TRIS_AMP__1C712748.png"/>
+
+
+Press enter and follow the prompts until you see CALIBRATION COMPLETE, then exit. For example, if the Durafet reads 8.40 in your TRIS buffer and your TRIS pH should be 8.27 according to your calibration curve, that is a SUCCESS, calibrate down to 8.27! 
 
 ### Tuesday 
 Introduce Larvae into system.
