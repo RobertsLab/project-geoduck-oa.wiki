@@ -18,8 +18,11 @@ HCl |	3.34
 TRIS |	9.684
 
 This is based on modifying Salinity to what Laura indicated Friday on the spreadsheet Rhonda provided: 
+
 <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Tris_buffer_recipe_1C71167D.png" alt="Tris_buffer_recipe_1C71167D.png"/>
 
+
+Durafets that (currently in system at ~14C) will be placed in beaker with Tris buffer, let sit for about 1 hour then single point calibrated to the value of:  XXXXXXX
 
 
 ### Tuesday 
