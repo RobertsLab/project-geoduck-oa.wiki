@@ -6,7 +6,7 @@ On the week of February 15th, we will attempt a system trial designed to test a 
 ### Monday 
 Make **Tris Buffer** and calibrate Durafets.
 
-Recipe is as follows: 
+Recipe is as follows to make up 1 liter: 
 
 Component   |	Target weight (g)
 -----------|---------------
@@ -16,6 +16,8 @@ MgSO4-(H2O)7 |	7.214
 CaCl2 dihydrate	| 1.580
 HCl (37%) |	3.34 mls
 TRIS |	9.684
+
+TRIS presumably is TRIS "base" - if it helps SOP6a refers to TRIS as 2-amino-2-hydroxymethyl-1,3-propanediol.
 
 This is based on modifying Salinity to what Laura indicated Friday on the spreadsheet Rhonda provided: 
 
