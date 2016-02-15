@@ -14,7 +14,7 @@ NaCl |	20.573
 KCl |	0.789
 MgSO4-(H2O)7 |	7.214
 CaCl2 dihydrate	| 1.580
-HCl |	3.34
+HCl (37%) |	3.34 mls
 TRIS |	9.684
 
 This is based on modifying Salinity to what Laura indicated Friday on the spreadsheet Rhonda provided: 
