@@ -42,11 +42,33 @@ Press enter and follow the prompts until you see CALIBRATION COMPLETE, then exit
 ### Tuesday 
 Introduce Larvae into system.
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/System-diagram_1C712DA9.png" alt="System-diagram_1C712DA9.png"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/System-diagram_key_1C73F707.png" alt="System-diagram_key_1C73F707.png"/>
 
-Larvae will be placed in tanks 2, 3, 4, and 6 at a density of XXXXX> Tanks 1 and 4 will remain empty so the we can measure TA in the context of biomass feedback.
+Larvae will be placed in tanks ...
 
 ### Wednesday 
+
+### Thursday 
+
+
+### Friday 
+
+
+### Saturday 
+
+
+### Sunday
+
+
+
+### Monday
+
+
+
+
+
+---
+
 Goal: To determine temporal variability and biomass feedbacks between ambient tanks, low pH tanks, and empty tanks.
 
 TA sample collection and poisoning with HgCl2 every 2 hours for a 24 hour period in replicate tanks (for each condition ambient, low pH, and empty) - The measurement of temp, salinity, and pH need to be done at the exact same time as the water sample collection (as close in time as possible, e.g., one person collects the water sample as the other records the measurements).
