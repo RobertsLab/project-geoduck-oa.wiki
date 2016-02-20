@@ -19,6 +19,9 @@ TRIS |	9.684
 
 TRIS presumably is TRIS "base" - if it helps SOP6a refers to TRIS as 2-amino-2-hydroxymethyl-1,3-propanediol.
 
+via Rhonda
+> Trizma base from Sigma (Primary Standard and Buffer, greater than or equal to 99.9% (titration), crystalline. Item #: T1503)
+
 This is based on modifying Salinity to what Laura indicated Friday on the spreadsheet Rhonda provided: 
 
 <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Tris_buffer_recipe_1C71167D.png" alt="Tris_buffer_recipe_1C71167D.png"/>
