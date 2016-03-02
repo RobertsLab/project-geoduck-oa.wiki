@@ -43,11 +43,36 @@ _screenshot from worksheet_
 Press enter and follow the prompts until you see CALIBRATION COMPLETE, then exit. For example, if the Durafet reads 8.40 in your TRIS buffer and your TRIS pH should be 8.27 according to your calibration curve, that is a SUCCESS, calibrate down to 8.27! 
 
 ### Tuesday 
-Introduce Larvae into system.
+Introduced Larvae into system.
 
+Approximately 4 million geoduck larvae arrived from TAylor; We pulled 5 200uL samples from 1 of the 4 containers with ~1.892L FSW and counted larvae (triplicates of each count):
+
+209; 219; 214 | Ave. 214
+196; 197; 194 | Ave. 196
+179; 179; 176 | Ave. 178
+175; 174; 173 | Ave. 174
+180; 185; 189 | Ave. 185
+Average of 189 indiv/200uL = 1.792M geoduck larvae in container sampled
+
+Introduced larvae to 4 culture tanks. 2 tanks remain without larvae (1 in treatment, 1 in control). Initial algae diet (@ ~11:00am):
+1×5 gallons of CM (diatom)
+1×5 gallons of 609 (flagellate)
+Dosing pump rate setting: 175 strokes/min
+
+Durafet calibration: Soaked all durafets in the same container (bottom ~3 inches submerged) of Tris buffer solution (see https://github.com/RobertsLab/project-geoduck-oa/wiki/Larval-trial-%231). Prior to calibrating the probes read the following:
+
+Yellow: 8.39
+Pink: 8.43
+Blue: 8.51
+Green: 8.46
+Measured temperature & salinity of Tris and used excel to determine pH(TRIS):Snip20160216_7
+
+At ~4pm took samples from tank 3 & 6 to estimate algae concentration using a hemocytometer. Concentration was low; difficult to count. If I was capturing accurate counts the concentration of algae was ~80K cells/mL. Added 5 gallons of CM, and 5 gallons of Ciso; maintained the 175 strokes/min. 
+
+Diagram of setup:
+
+Snip20160216_8
 <img src="http://eagle.fish.washington.edu/cnidarian/skitch/System-diagram_key_1C73F707.png" alt="System-diagram_key_1C73F707.png"/>
-
-Larvae will be placed in tanks ...
 
 ### Wednesday 
 
