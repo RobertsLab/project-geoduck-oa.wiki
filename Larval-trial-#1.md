@@ -70,9 +70,11 @@ Larvae will be placed in tanks ...
 
 **Laura's Logistical Lessons Learned:**
 * Spray the filters daily (or every other day), and change frequently. I used 2 sets of new filters over the ~2 week period; sprayed with fresh water daily, pulled them after 3 days of use, and sprayed/let dry. I used each set of new filters twice, and they still appear to have some life in them.
+
 Water chemistry sampling:
 * Use silo with screen to take samples in tanks with larvae (to avoid removing larvae)
 * When working alone, it was fastest to take water samples AND fill tri-pours at the same time, then quickly dose samples with HgCl and return to the dry lab to take T, S & pH.
+
 Algae: 
 * Try to re-fill the algae header tank in the morning; you are more likely to have your pick of the strains in the AM.
 * The dosing rate that I settled on was 150 strokes/minute.  With more diligent algae counting you may be able to fine-tune the rate, however algae concentrations in the Calwell tanks will change daily. 
