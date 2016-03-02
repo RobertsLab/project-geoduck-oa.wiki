@@ -47,16 +47,14 @@ Introduced Larvae into system.
 
 Approximately 4 million geoduck larvae arrived from TAylor; We pulled 5 200uL samples from 1 of the 4 containers with ~1.892L FSW and counted larvae (triplicates of each count):
 
-209; 219; 214 | Ave. 214
-196; 197; 194 | Ave. 196
-179; 179; 176 | Ave. 178
-175; 174; 173 | Ave. 174
-180; 185; 189 | Ave. 185
+* 209; 219; 214 | Ave. 214
+* 196; 197; 194 | Ave. 196
+* 179; 179; 176 | Ave. 178
+* 175; 174; 173 | Ave. 174
+* 180; 185; 189 | Ave. 185
 Average of 189 indiv/200uL = 1.792M geoduck larvae in container sampled
 
-Introduced larvae to 4 culture tanks. 2 tanks remain without larvae (1 in treatment, 1 in control). Initial algae diet (@ ~11:00am):
-1×5 gallons of CM (diatom)
-1×5 gallons of 609 (flagellate)
+Introduced larvae to 4 culture tanks. 2 tanks remain without larvae (1 in treatment, 1 in control). Initial algae diet (@ ~11:00am): 5 gallons of CM (diatom), 5 gallons of 609 (flagellate)
 Dosing pump rate setting: 175 strokes/min
 
 Durafet calibration: Soaked all durafets in the same container (bottom ~3 inches submerged) of Tris buffer solution (see https://github.com/RobertsLab/project-geoduck-oa/wiki/Larval-trial-%231). Prior to calibrating the probes read the following:
@@ -71,8 +69,7 @@ At ~4pm took samples from tank 3 & 6 to estimate algae concentration using a hem
 
 Diagram of setup:
 
-Snip20160216_8
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/System-diagram_key_1C73F707.png" alt="System-diagram_key_1C73F707.png"/>
+[placeholder for system diagram, initial setup]
 
 ### Wednesday 
 
