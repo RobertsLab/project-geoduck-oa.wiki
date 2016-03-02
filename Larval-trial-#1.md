@@ -68,7 +68,7 @@ Larvae will be placed in tanks ...
 
 
 
-### Laura's Logistical Lessons Learned:
+**Laura's Logistical Lessons Learned:**
 •	Spray the filters daily (or every other day), and change frequently. I used 2 sets of new filters over the ~2 week period; sprayed with fresh water daily, pulled them after 3 days of use, and sprayed/let dry. I used each set of new filters twice, and they still appear to have some life in them.
 •	Water chemistry sampling:
 o	Use silo with screen to take samples in tanks with larvae (to avoid removing larvae)
