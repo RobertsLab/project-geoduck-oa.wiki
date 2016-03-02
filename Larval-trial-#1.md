@@ -68,6 +68,19 @@ Larvae will be placed in tanks ...
 
 
 
+### Laura's Logistical Lessons Learned:
+•	Spray the filters daily (or every other day), and change frequently. I used 2 sets of new filters over the ~2 week period; sprayed with fresh water daily, pulled them after 3 days of use, and sprayed/let dry. I used each set of new filters twice, and they still appear to have some life in them.
+•	Water chemistry sampling:
+o	Use silo with screen to take samples in tanks with larvae (to avoid removing larvae)
+o	When working alone, it was fastest to take water samples AND fill tri-pours at the same time, then quickly dose samples with HgCl and return to the dry lab to take T, S & pH.
+•	Algae: 
+o	Try to re-fill the algae header tank in the morning; you are more likely to have your pick of the strains in the AM.
+o	The dosing rate that I settled on was 150 strokes/minute.  With more diligent algae counting you may be able to fine-tune the rate, however algae concentrations in the Calwell tanks will change daily. 
+o	I cleaned the algae dosing pumps and lines every other day with fresh water+bleach, then flushed with fresh water.  The pump was disconnected from the FSW plumbing, so the culture tank manifold did not get cleaned. Perhaps we need to consider how to do this?
+•	Only ambient FWS was needed in Trial #1; we did not use the heated line. If using the heated and ambient lines simultaneously, do not open the ambient line fully as its pressure is much higher than the heated line and the temperature regulator will not be able to compensate.
+•	If transferring genomic samples to Rick’s lab at night, wear a headlamp and walk carefully – don’t trip and lose a vial, because you won’t find it at night!
+•	60um banjos need to be cleaned at least every 24 hrs.
+•	
 
 
 ---
@@ -77,4 +90,3 @@ Goal: To determine temporal variability and biomass feedbacks between ambient ta
 TA sample collection and poisoning with HgCl2 every 2 hours for a 24 hour period in replicate tanks (for each condition ambient, low pH, and empty) - The measurement of temp, salinity, and pH need to be done at the exact same time as the water sample collection (as close in time as possible, e.g., one person collects the water sample as the other records the measurements).
 
 This should tell us the effects of the larvae and live feed on the chemistry, as well as the variability between tanks within a treatment, and the temporal variability in the system with and without the biology.
-
