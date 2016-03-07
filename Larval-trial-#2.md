@@ -1,6 +1,6 @@
 
 
-Experimental Manipulation
+##Experimental Manipulation
 
 Ambient pCO2 ~540 µatm
 High pCO2 ~1600 µatm
@@ -8,7 +8,7 @@ High pCO2 ~1600 µatm
 Days 0-6 of pCO2 alone
 Days 7-10 add temperature ramp?
 
-Sampling Targets
+**Sampling Targets**
 Time points?
 Day 0
 Day 2
@@ -17,18 +17,18 @@ Day 6
 Day 8
 Day 10
 
-Sample Number
+**Sample Number**
 Target 10,000 larvae per sample for Molecular work
 Target 100 larvae per sample for size and morphometrics
 Get % mortality from larval counts
 
-Sample Replicates
+**Sample Replicates**
 Minimum 3 replicates per tank per time point?
 
 
-Daily Plans
+##Daily Plans
 
-3/7
+**3/7 - Prep Day**
 HgCL2 Safety Training
 Clean all tanks
 Clean feed tanks and lines
@@ -45,8 +45,7 @@ Daily Measurements
 Label TA bottles
 	
 
-3/8
-Day 0
+**3/8 - Day 0**
 Install Banjo Filters 60µm?
 Daily Measurements
 Water sample for TA
@@ -64,8 +63,7 @@ Split larvae into 6 treatments of equal density
 Count feed density in tanks
 Check for visual mortality or issues in treatment tanks
 
-3/9 - Light Day
-Day 1
+**3/9 - Day 1 - Light Day**
 Daily Measurements
 Check for visual mortality or issues in treatment tanks
 Water sample for TA
@@ -75,7 +73,7 @@ Fill feed
 Rinse Banjo Filters check for damage
 
 
-3/10 - Heavy Day
+**3/10 - Day 2 - Heavy Day**
 Day 2
 Daily Measurements
 Check for visual mortality or issues in treatment tanks
@@ -94,6 +92,8 @@ Replace larvae in System
 
 
 Repeat light and heavy days after fully detailed
+
+##Questions
 
 Decide if we want to use temperature ramp
 Check to see if we can do latent effects in 2 ambient tanks while running trial #3 in 6 treatment tanks
